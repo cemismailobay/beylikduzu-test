@@ -40,6 +40,8 @@ node mob.js                      # telefon bellek ölçümü
 Chrome yolu farklıysa `CHROME=/yol/chrome` ver. Testler yavaş (yazılım GPU'su), her biri ~1 dk.
 Overture harita betikleri: `tools/overture/` (fetch.py, fetch_seg.py, fetch_pl.py, conv.py → map.json), `ov/` klasörüne yazar.
 
+Kalıcı test tarayıcısı `node drv.js` (:9123) ve eski oturumlardan arka plan bilgisi: `tools/NOTLAR.md` (bilgi amaçlı, kural değil).
+
 ## Bekleyen işler
 - Trafik yapay zekâsı Faz 2 (şerit takibi, takip mesafesi, kavşak kuralları, yoğun saat, 100+ araç LOD): İsmail "başla" demeden başlama.
 - Faz 3: İETT, metrobüs, taksi, kamyon, kurye, çöp kamyonu, sürücü kişilikleri, kaza + ambulans.
